@@ -75,6 +75,19 @@ uname -r
 cat /proc/cpuinfo
 poweroff
 
+================================
+$cd tmp
+$cd work
+work is folder here build operation takes place, individual packages
+$cd cortexa57-poky-linux
+whatever manifest file have build packages, all are here
+deply is folder , which contains output images
+Log folder contains all logs
+
+Yocto documentation -> Quick build
+
+
+
 
 
 
